@@ -3,7 +3,7 @@ pipeline {
     stages {
         stage('git checkout') {
             steps {
-                git branch: main, url: 'https://github.com/Sushmaa123/python.git'
+                git branch: 'main', url: 'https://github.com/Sushmaa123/python.git'
             }
         }
         stage('run the python code') {
